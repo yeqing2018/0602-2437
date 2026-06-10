@@ -44,6 +44,11 @@ export function useGameState() {
 
   function resetHole() {
     const hole = currentHole.value
+    const previousPutts = state.puttsPerHole[state.currentHoleIndex] || 0
+    if (previousPutts > 0) {
+      state.puttsPerHole[state.currentHoleIndex] = 0
+      state.totalPutts -= previousPutts
+    }
     state.ball = createInitialBall(hole.ballStart)
     state.putter = createInitialPutter()
     state.phase = 'aiming'

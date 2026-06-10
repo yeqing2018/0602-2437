@@ -6,6 +6,17 @@ export const CANVAS_HEIGHT = 600
 export const HOLES: Hole[] = [
   {
     id: 1,
+    name: '一杆进洞',
+    par: 1,
+    ballStart: { x: 450, y: 500 },
+    holePosition: { x: 450, y: 100 },
+    slopes: [
+      { centerX: 450, centerY: 300, radius: 300, direction: 0, angle: 0.005 }
+    ],
+    obstacles: []
+  },
+  {
+    id: 2,
     name: '练习洞',
     par: 2,
     ballStart: { x: 150, y: 300 },
@@ -16,7 +27,7 @@ export const HOLES: Hole[] = [
     obstacles: []
   },
   {
-    id: 2,
+    id: 3,
     name: '左斜坡',
     par: 2,
     ballStart: { x: 150, y: 150 },
@@ -29,7 +40,7 @@ export const HOLES: Hole[] = [
     ]
   },
   {
-    id: 3,
+    id: 4,
     name: '双丘挑战',
     par: 3,
     ballStart: { x: 100, y: 500 },
@@ -44,7 +55,7 @@ export const HOLES: Hole[] = [
     ]
   },
   {
-    id: 4,
+    id: 5,
     name: '蛇形果岭',
     par: 3,
     ballStart: { x: 120, y: 80 },
@@ -60,7 +71,7 @@ export const HOLES: Hole[] = [
     ]
   },
   {
-    id: 5,
+    id: 6,
     name: '大师级',
     par: 3,
     ballStart: { x: 80, y: 300 },

@@ -106,7 +106,7 @@ export function usePhysics() {
     }
 
     for (const obs of obstacles) {
-      if (obs.type === 'sand') continue
+      if (obs.type === 'sand' || obs.type === 'water') continue
       const closestX = Math.max(obs.x, Math.min(x, obs.x + obs.width))
       const closestY = Math.max(obs.y, Math.min(y, obs.y + obs.height))
       const distX = x - closestX
